@@ -1,76 +1,152 @@
 <div align="center">
 
-# Othmane Moussawi
-
-### AI & Data Engineering Student
-**Machine Learning · Generative AI · Agentic AI · RAG · Knowledge Graphs · Data Engineering**
-
-Casablanca, Morocco · Seeking a **6-month PFE internship — 2027**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Othmane Moussawi — AI and Data engineering student. Builds RAG, multi-agent systems, data platforms and speech models. Seeking a 4 to 6 month PFE internship from February 2027." src="assets/header-dark.svg" width="100%">
+</picture>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Othmane%20Moussawi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/othmanemoussawi/)
-[![GitHub](https://img.shields.io/badge/GitHub-OthmaneW37-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/OthmaneW37)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-OthmaneW-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/OthmaneW)
+[![Play](https://img.shields.io/badge/▶%20Play-Le%20Gardien%20du%20Brouillard-8250df?style=flat-square)](https://othmanew37.github.io/LeGardienDuBrouillard/)
 
 </div>
 
 ---
 
-## About
-
-I'm an engineering student at **EMSI Casablanca**, specializing in **Artificial Intelligence & Data**. I build end-to-end AI and data systems, from ingestion and modeling to APIs, retrieval pipelines and user-facing applications.
-
-My recent work spans **data engineering**, **multi-agent RAG**, **hybrid graph/vector retrieval**, **fraud detection**, NLP and applied machine learning.
-
----
-
-## Selected Projects
+## 🗣️ Speech AI
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**AI Gateway**](https://github.com/OthmaneW37/AI-Gateway) | Unified LLM gateway exposing multiple providers through a consistent API with retries, fallbacks, routing, structured output and streaming. | Python · FastAPI · HTTPX · Pydantic · SSE · Pytest · Docker |
-| [**AnalyticsNews**](https://github.com/OthmaneW37/AnalyticsNews) | End-to-end multilingual news data platform with Bronze/Silver/Gold layers, streaming, orchestration, NLP enrichment and an analytics dashboard. | Python · Kafka · Airflow · MinIO · DuckDB · BERTopic · FastAPI · Docker · Kubernetes · Next.js |
-| [**WAC Sport Analytics**](https://github.com/OthmaneW37/multi-agent-rag) | Multi-agent RAG pipeline for tactical football analysis with specialized Scout, Modeler, Tactician and Validator agents. | Python · LangChain · LlamaIndex · ChromaDB · FastAPI |
-| [**FraudIA**](https://github.com/OthmaneW37/FraudIA) | End-to-end fraud detection system with imbalanced-learning, explainability and model evaluation. | Python · Scikit-learn · XGBoost · SHAP · Pandas · SMOTE |
+| [**Tachelhit ASR** ⵜⴰⵛⵍⵃⵉⵜ](https://github.com/OthmaneW37/tachelhit-asr) | Speech translation and transcription for **Tachelhit**, the Amazigh language of the Souss, spoken by millions but rarely written. Whisper fine-tuning, and the goal of a first open transcription test set. 🚧 *work in progress* | Whisper · PyTorch · HF Transformers · AMD ROCm |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | Offline push-to-talk dictation for Windows. Two engines: Whisper, and a **Conformer + CTC written and trained from scratch** (BPE tokenizer, log-Mel features, SpecAugment). | PyTorch · faster-whisper · Gradio |
+
+<details>
+<summary><b>Architecture — Tachelhit ASR</b></summary>
+
+```mermaid
+flowchart LR
+  A[Tachelhit audio<br/>films + crowdsourced] --> B[16 kHz decoding<br/>Souss accent filter]
+  B --> C[Whisper fine-tuning<br/>single AMD GPU · ROCm]
+  C --> D[Phase A<br/>speech → Arabic text]
+  C --> E[Phase B<br/>speech → Latin / Tifinagh]
+  D & E --> F[WER · CER · chrF]
+```
+</details>
+
+## 🧠 Agents, RAG & LLM infrastructure
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**AI Gateway**](https://github.com/OthmaneW37/AI-Gateway) | One API in front of several LLM providers: routing, retries, fallbacks, structured output and streaming. | FastAPI · HTTPX · Pydantic · SSE · Pytest · Docker |
+| [**WAC Sport Analytics**](https://github.com/OthmaneW37/multi-agent-rag) | Multi-agent RAG for football tactics: Scout, Modeler, Tactician and Validator agents. | LangChain · LlamaIndex · ChromaDB · FastAPI |
+| [**Literary Knowledge Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | Local assistant for novels: BM25 + graph retrieval, answers with verifiable citations. | Ollama · Neo4j · BM25 |
+
+<details>
+<summary><b>Architecture — AI Gateway & WAC Sport Analytics</b></summary>
+
+```mermaid
+flowchart LR
+  C[Client] --> G[FastAPI gateway]
+  G --> R{Router}
+  R --> P1[Provider A]
+  R -. retry / fallback .-> P2[Provider B]
+  R -. fallback .-> P3[Provider C]
+  P1 & P2 & P3 --> S[Structured output<br/>or SSE stream] --> C
+```
+
+```mermaid
+flowchart LR
+  Q[Tactical question] --> S[Scout]
+  S --> M[Modeler]
+  M --> T[Tactician]
+  T --> V[Validator]
+  V --> A[Grounded answer]
+  DB[(ChromaDB<br/>FootyStats data)] -.-> S
+```
+</details>
+
+## 🏗️ Data platforms
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | Predicts from a post's first 10 minutes of engagement whether it will be in the top 1 % one hour later. Kappa + medallion lakehouse on the live Bluesky firehose. Team of three: I own ingestion, Bronze/Silver, data quality, pseudonymisation and replay. | Kafka · Spark · Delta Lake · Great Expectations · MLflow · Docker |
+| [**AnalyticsNews**](https://github.com/OthmaneW37/AnalyticsNews) | Multilingual news data platform: streaming, orchestration, NLP enrichment and an analytics dashboard. | Kafka · Airflow · MinIO · DuckDB · BERTopic · FastAPI · Kubernetes · Next.js |
+
+<details>
+<summary><b>Architecture — BlueBuzz</b></summary>
+
+```mermaid
+flowchart LR
+  J[Bluesky Jetstream] --> K[(Kafka<br/>single log)]
+  K --> B[Bronze<br/>raw events]
+  B --> S[Silver<br/>quality checks · pseudonymised]
+  S --> G[Gold<br/>features · Spark SQL cube]
+  G --> ML[MLlib + MLflow<br/>virality at H+1]
+  K -. Kappa replay .-> B
+```
+</details>
+
+## 🎮 Neuroevolution
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Le Gardien du Brouillard**](https://github.com/OthmaneW37/LeGardienDuBrouillard) · [▶ play](https://othmanew37.github.io/LeGardienDuBrouillard/) | Souls-like boss fight where the boss is **not scripted**: a neural network trained by a genetic algorithm picks its moves, and Reynolds steering behaviours carry them out. Includes a five-ghoul pack sharing one network that learned to surround the player. | JavaScript · p5.js · neural nets · genetic algorithms |
+
+<details>
+<summary><b>How the boss thinks</b></summary>
+
+```mermaid
+flowchart LR
+  P[What the boss perceives<br/>distance · player state · obstacles] --> N[Neural network<br/>weights evolved by selection]
+  N --> W[Decision]
+  W --> B[seek · arrive · flee · evade<br/>pursue · wander · avoid]
+  B --> A[Boss movement & attacks]
+  A -. fitness in training fights .-> E[Genetic algorithm] -.-> N
+```
+</details>
+
+## 🔍 Applied ML
+
+- [**FraudIA**](https://github.com/OthmaneW37/FraudIA) — fraud detection with imbalanced learning, SHAP explanations and human-in-the-loop review. *XGBoost · SHAP · SMOTE*
+- [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) — French customer-review classifier shipped as a CLI, an API with an abstention threshold, a Streamlit UI and a pip package. *scikit-learn · FastAPI · Streamlit*
+
+<details>
+<summary><b>More projects</b></summary>
+
+- [**Knowledge Graph RAG**](https://github.com/OthmaneW37/knowledge-graph-rag) — hybrid graph + vector retrieval for grounded LLM answers.
+- [**LucidSelect**](https://github.com/OthmaneW37/LucidSelect) — Chrome extension: ask an LLM about the text you select on a page.
+- [**Moments**](https://github.com/OthmaneW37/Moments) — full-stack social memory app, FastAPI + React, PWA and image analysis.
+- [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) — Flutter + Firestore shop where Gemini detects a garment's category from its photo.
+</details>
 
 ---
 
-## Also Building
+## 🛠️ Now shipping
 
-- [**Knowledge Graph RAG**](https://github.com/OthmaneW37/knowledge-graph-rag) — hybrid retrieval combining graph relationships and semantic vector search for grounded LLM answers.
-- [**Literary Knowledge Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) — local literary assistant with BM25, Ollama, verifiable citations and optional Neo4j graph retrieval.
-- [**LucidSelect**](https://github.com/OthmaneW37/LucidSelect) — Chrome extension for contextual LLM queries directly from selected webpage text.
-- [**Moments**](https://github.com/OthmaneW37/Moments) — full-stack social memory app built with FastAPI and React, with PWA and image-analysis features.
+<!--NOW:START-->
+| Repo | Last commit | When |
+|---|---|---|
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(handoff): passation du volet 2 écrite comme des consignes directes à Ramzi | today |
+| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le README | 2 days ago |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(direct): lire un apercu audio borne sans interrompre la capture | 4 days ago |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | CI : epingler les versions des dependances (pytest 9 casse un test du client) | 25 days ago |
+| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Fix WSL training issues: single-process data prep, batch 8 x 4 | 1 mo ago |
 
----
+<sub>Auto-updated by GitHub Actions · 2026-12-06</sub>
+<!--NOW:END-->
 
-## Core Stack
+## ⚙️ Stack
 
-**AI / ML**  
-Python · Scikit-learn · TensorFlow · Pandas · NumPy · XGBoost · Machine Learning · Deep Learning
-
-**Generative AI**  
-LangChain · LlamaIndex · ChromaDB · RAG · ReAct Agents · Neo4j · Prompt Engineering · Ollama
-
-**Data Engineering**  
-SQL · Kafka · Airflow · DuckDB · MinIO · Docker · Kubernetes
-
-**Backend / Engineering**  
-FastAPI · REST APIs · Git · Linux/Bash · Java · C/C++ · JavaScript
-
----
-
-## Current Focus
-
-- Building robust **RAG and GraphRAG** systems
-- Exploring **agentic AI** and multi-agent orchestration
-- Designing **production-style data pipelines** and analytics platforms
-- Strengthening ML projects with reproducible evaluation and explainability
-- Preparing for a **2027 AI / Data Science PFE internship in France**
+**ML / DL** Python · PyTorch · TensorFlow · scikit-learn · XGBoost · Whisper  
+**GenAI** LangChain · LlamaIndex · Ollama · ChromaDB · Neo4j · RAG / GraphRAG · agents  
+**Data** SQL · Kafka · Spark · Delta Lake · Airflow · DuckDB · MinIO  
+**Engineering** FastAPI · Docker · Kubernetes · GitHub Actions · Linux · Java · C/C++ · JavaScript · Flutter
 
 ---
 
 <div align="center">
 
-**Open to AI, Data Science, Machine Learning, Generative AI, NLP and Data Engineering internship opportunities.**
+**Open to a 4–6 month PFE internship from February 2027** — AI · ML · GenAI · Data Engineering · France or Casablanca
 
 </div>

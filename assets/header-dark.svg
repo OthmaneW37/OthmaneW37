@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="362" viewBox="0 0 900 362" role="img" aria-label="Othmane Moussawi — AI and Data engineering student. Builds RAG, multi-agent systems, data platforms and speech models. Seeking a 4 to 6 month PFE internship from February 2027.">
+<style>
+  text { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; font-size:15px; white-space:pre; }
+  .l { opacity:0; animation:show .25s ease-out forwards; }
+  @keyframes show { to { opacity:1; } }
+  @keyframes type { from { width:0; } }
+  @keyframes blink { 50% { opacity:0; } }
+  .cursor { animation:blink 1s step-end infinite; }
+  @media (prefers-reduced-motion: reduce) { .l { animation:none; opacity:1; } #typeclip rect { animation:none; } }
+</style>
+<rect x="1" y="1" width="898" height="360" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 13 a12 12 0 0 1 12 -12 h874 a12 12 0 0 1 12 12 v29 h-898 z" fill="#161b22"/>
+<line x1="1" y1="42" x2="899" y2="42" stroke="#30363d"/>
+<circle cx="24" cy="21" r="6" fill="#ff5f57"/>
+<circle cx="44" cy="21" r="6" fill="#febc2e"/>
+<circle cx="64" cy="21" r="6" fill="#28c840"/>
+<text x="450.0" y="26" text-anchor="middle" fill="#7d8590" style="font-size:13px">othmane — profile-rag — 90×12</text>
+<defs><clipPath id="typeclip"><rect x="32" y="66" width="456.50000000000006" height="28" style="animation:type 1.6s steps(50) 0.4s both"/></clipPath></defs>
+<text x="34" y="86" clip-path="url(#typeclip)"><tspan fill="#3fb950">othmane@casablanca</tspan><tspan fill="#7d8590">:~$ </tspan><tspan fill="#e6edf3">rag.query("who is othmane?")</tspan></text>
+<text class="l" x="34" y="111" style="animation-delay:2.30s"><tspan fill="#7d8590">› retrieving 30+ repos · reranking · grounding answer… </tspan><tspan fill="#3fb950">done</tspan></text>
+<text class="l" x="34" y="161" style="animation-delay:3.20s"><tspan fill="#58a6ff">» </tspan><tspan fill="#e6edf3">AI &amp; Data engineering student — EMSI Casablanca × Université Côte d'Azur (M2 IA2)</tspan></text>
+<text class="l" x="34" y="186" style="animation-delay:3.65s"><tspan fill="#58a6ff">» </tspan><tspan fill="#e6edf3">Builds RAG / GraphRAG, multi-agent systems and data platforms </tspan><tspan fill="#d2a8ff">[1][2]</tspan></text>
+<text class="l" x="34" y="211" style="animation-delay:4.10s"><tspan fill="#58a6ff">» </tspan><tspan fill="#e6edf3">Fine-tunes speech models for a low-resource language: Tachelhit </tspan><tspan fill="#d2a8ff">[3]</tspan></text>
+<text class="l" x="34" y="236" style="animation-delay:4.55s"><tspan fill="#58a6ff">» </tspan><tspan fill="#e6edf3">Trains game AI by neuroevolution, for fun and for class </tspan><tspan fill="#d2a8ff">[4]</tspan></text>
+<text class="l" x="34" y="261" style="animation-delay:5.00s"><tspan fill="#58a6ff">» </tspan><tspan fill="#e3b341">Seeking a 4–6 month PFE internship · Feb 2027 · France / Casablanca</tspan></text>
+<text class="l" x="34" y="311" style="animation-delay:5.45s"><tspan fill="#7d8590">sources: </tspan><tspan fill="#d2a8ff">[1] AI-Gateway  [2] BlueBuzz  [3] tachelhit-asr  [4] LeGardienDuBrouillard</tspan></text>
+<g class="l" style="animation-delay:5.90s"><text x="34" y="336"><tspan fill="#3fb950">othmane@casablanca</tspan><tspan fill="#7d8590">:~$ </tspan></text><rect class="cursor" x="233.10000000000002" y="322" width="9" height="18" fill="#e6edf3"/></g>
+</svg>
