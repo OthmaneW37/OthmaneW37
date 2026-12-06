@@ -127,11 +127,11 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(handoff): passation du volet 2 écrite comme des consignes directes à Ramzi | today |
-| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le README | 2 days ago |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | feat: editorial reports for publishers and an optional hosted model | today |
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(handoff): passation du volet 2 écrite comme des consignes direct… | today |
+| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 2 days ago |
 | [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(direct): lire un apercu audio borne sans interrompre la capture | 4 days ago |
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | CI : epingler les versions des dependances (pytest 9 casse un test du client) | 25 days ago |
-| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Fix WSL training issues: single-process data prep, batch 8 x 4 | 1 mo ago |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | CI : epingler les versions des dependances (pytest 9 casse un test du… | 25 days ago |
 
 <sub>Auto-updated by GitHub Actions · 2026-12-06</sub>
 <!--NOW:END-->
