@@ -127,13 +127,13 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | today |
-| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(handoff): passation du volet 2 écrite comme des consignes direct… | yesterday |
-| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 4 days ago |
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(direct): lire un apercu audio borne sans interrompre la capture | 6 days ago |
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | CI : epingler les versions des dependances (pytest 9 casse un test du… | 27 days ago |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 2 days ago |
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(handoff): passation du volet 2 écrite comme des consignes direct… | 3 days ago |
+| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 5 days ago |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(direct): lire un apercu audio borne sans interrompre la capture | 7 days ago |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | CI : epingler les versions des dependances (pytest 9 casse un test du… | 28 days ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-08</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-09</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
