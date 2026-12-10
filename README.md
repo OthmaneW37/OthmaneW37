@@ -127,13 +127,13 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 2 days ago |
-| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(handoff): passation du volet 2 écrite comme des consignes direct… | 3 days ago |
-| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 5 days ago |
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(direct): lire un apercu audio borne sans interrompre la capture | 7 days ago |
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | CI : epingler les versions des dependances (pytest 9 casse un test du… | 28 days ago |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | test(direct): verifier la configuration de l'intervalle et de la fene… | today |
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): documenter les variables ML et statistiques de gold.ml_… | today |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 3 days ago |
+| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 6 days ago |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | CI : epingler les versions des dependances (pytest 9 casse un test du… | 29 days ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-09</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-10</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
