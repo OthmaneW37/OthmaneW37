@@ -128,12 +128,12 @@ flowchart LR
 | Repo | Last commit | When |
 |---|---|---|
 | [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | today |
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(modele): filtrage VAD basse frequence, modele de langue BPE 4-gr… | yesterday |
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 6 days ago |
-| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 9 days ago |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(modele): filtrage VAD basse frequence, modele de langue BPE 4-gr… | 2 days ago |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 7 days ago |
+| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 10 days ago |
 | [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | CI : epingler les versions des dependances (pytest 9 casse un test du… | 1 mo ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-13</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-14</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
