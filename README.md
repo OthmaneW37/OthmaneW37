@@ -127,13 +127,13 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(ui): refaire l'interface autour d'une règle acoustique de 80 ban… | today |
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP7 : RAG local, evaluation et securite | today |
-| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | 3 days ago |
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 9 days ago |
-| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 12 days ago |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(ui): refaire l'interface autour d'une règle acoustique de 80 ban… | yesterday |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP7 : RAG local, evaluation et securite | yesterday |
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | 4 days ago |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 10 days ago |
+| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 13 days ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-17</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-18</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
