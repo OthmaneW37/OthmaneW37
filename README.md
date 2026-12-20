@@ -127,13 +127,13 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(ui): refaire l'interface autour d'une règle acoustique de 80 ban… | 2 days ago |
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP7 : RAG local, evaluation et securite | 2 days ago |
-| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | 5 days ago |
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 11 days ago |
-| [**BuyClothesFlutterApp**](https://github.com/OthmaneW37/BuyClothesFlutterApp) | Rendu : captures d'ecran, images de test de l'IA et auteur dans le RE… | 14 days ago |
+| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Merge pull request #1 from OthmaneW37/feat/finalisation | today |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(ui): refaire l'interface autour d'une règle acoustique de 80 ban… | 3 days ago |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP7 : RAG local, evaluation et securite | 3 days ago |
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | 6 days ago |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 12 days ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-19</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-20</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
