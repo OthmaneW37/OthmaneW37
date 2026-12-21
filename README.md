@@ -127,13 +127,13 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Merge pull request #1 from OthmaneW37/feat/finalisation | today |
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(ui): refaire l'interface autour d'une règle acoustique de 80 ban… | 3 days ago |
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP7 : RAG local, evaluation et securite | 3 days ago |
-| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | 6 days ago |
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | release: v0.3.0 | 12 days ago |
+| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Release v0.2.0: KenLM 3-gram, semi-supervised MMS v2, OmniASR v2 & So… | today |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | docs: add 13-slide defense PowerPoint and 1080p narrated demo video | yesterday |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | feat(ui): refaire l'interface autour d'une règle acoustique de 80 ban… | 4 days ago |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP7 : RAG local, evaluation et securite | 4 days ago |
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | 7 days ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-20</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-21</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
