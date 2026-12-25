@@ -127,13 +127,13 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP8 : pipeline Kubeflow | today |
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | fix(ui): retablir la transcription de fichiers audio | today |
-| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Release v0.2.0: KenLM 3-gram, semi-supervised MMS v2, OmniASR v2 & So… | 3 days ago |
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | docs: add 13-slide defense PowerPoint and 1080p narrated demo video | 3 days ago |
-| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | 10 days ago |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP8 : pipeline Kubeflow | yesterday |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | fix(ui): retablir la transcription de fichiers audio | yesterday |
+| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Release v0.2.0: KenLM 3-gram, semi-supervised MMS v2, OmniASR v2 & So… | 4 days ago |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | docs: add 13-slide defense PowerPoint and 1080p narrated demo video | 4 days ago |
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | docs(volet2): actualiser les references documentaires du volet 2 | 11 days ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-24</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-25</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
