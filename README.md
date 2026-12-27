@@ -127,13 +127,13 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**Zanqa**](https://github.com/OthmaneW37/Zanqa) | Cadrage : état de l'art, interviews, cahier des charges et version mi… | today |
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP8 : pipeline Kubeflow | 2 days ago |
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | fix(ui): retablir la transcription de fichiers audio | 2 days ago |
-| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Release v0.2.0: KenLM 3-gram, semi-supervised MMS v2, OmniASR v2 & So… | 5 days ago |
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | docs: add 13-slide defense PowerPoint and 1080p narrated demo video | 5 days ago |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | docs: add 13-slide defense PowerPoint and 1080p narrated demo video | today |
+| [**Zanqa**](https://github.com/OthmaneW37/Zanqa) | Cadrage : état de l'art, interviews, cahier des charges et version mi… | yesterday |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP8 : pipeline Kubeflow | 3 days ago |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | fix(ui): retablir la transcription de fichiers audio | 3 days ago |
+| [**tachelhit-asr**](https://github.com/OthmaneW37/tachelhit-asr) | Release v0.2.0: KenLM 3-gram, semi-supervised MMS v2, OmniASR v2 & So… | 6 days ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-26</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-27</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
