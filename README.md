@@ -127,13 +127,13 @@ flowchart LR
 <!--NOW:START-->
 | Repo | Last commit | When |
 |---|---|---|
-| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | feat(grafana): séparer la supervision de la plateforme et la collecte… | today |
-| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | feat(portable): include corpus, embeddings, built UI and GitHub Relea… | yesterday |
-| [**Zanqa**](https://github.com/OthmaneW37/Zanqa) | Cadrage : état de l'art, interviews, cahier des charges et version mi… | 3 days ago |
-| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP8 : pipeline Kubeflow | 5 days ago |
-| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | fix(ui): retablir la transcription de fichiers audio | 5 days ago |
+| [**BlueBuzz**](https://github.com/OthmaneW37/BlueBuzz) | feat(grafana): séparer la supervision de la plateforme et la collecte… | yesterday |
+| [**Literary-Knowledge-Graph**](https://github.com/OthmaneW37/Literary-Knowledge-Graph) | feat(portable): include corpus, embeddings, built UI and GitHub Relea… | 2 days ago |
+| [**Zanqa**](https://github.com/OthmaneW37/Zanqa) | Cadrage : état de l'art, interviews, cahier des charges et version mi… | 4 days ago |
+| [**sentiment-app**](https://github.com/OthmaneW37/sentiment-app) | TP8 : pipeline Kubeflow | 6 days ago |
+| [**Vocalis**](https://github.com/OthmaneW37/Vocalis) | fix(ui): retablir la transcription de fichiers audio | 6 days ago |
 
-<sub>Auto-updated by GitHub Actions · 2026-12-29</sub>
+<sub>Auto-updated by GitHub Actions · 2026-12-30</sub>
 <!--NOW:END-->
 
 ## ⚙️ Stack
